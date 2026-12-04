@@ -6,7 +6,7 @@
 ## Projects
 - [FronyBoard](https://github.com/Cafelatte1/FronyBoard): AI 네이티브 개발 환경을 위한 프로젝트 관리 툴
 - [FronyBrowser](https://github.com/Cafelatte1/FronyBrowser): AI 에이전트를 위한 개인정보보안 기능이 내장된 브라우저
-- [Tronia](https://tronia.frony.app/): 2030전용 해외여행 패키지 모음 사이트
+- [Tronia](https://tronia.frony.app/): 2030전용 해외여행 패키지 비교 웹사이트
 
 ## Awards
 - [Kaggle NeurIPS 2024 - Silver Medal](https://www.kaggle.com/code/cafelatte1/81th-solution-1dcnn-with-all-data-feat-densenet)
